@@ -1,0 +1,12 @@
+{
+  "name": "gtm-complianz-setup",
+  "version": "1.0.0",
+  "description": "Setup script for My Complianz Consent Mode v2 in Google Tag Manager",
+  "main": "setup.js",
+  "scripts": {
+    "setup": "node setup.js"
+  },
+  "dependencies": {
+    "googleapis": "^126.0.0"
+  }
+}
